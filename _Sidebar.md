@@ -6,6 +6,7 @@ Setup
 - [Install Python](Install-Python)
 - [Optional tools](Optional-Tools)
 - [Troubleshooting](Troubleshooting)
+- [Command list](Command-List)
 
 Elsewhere
 

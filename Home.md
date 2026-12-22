@@ -8,3 +8,4 @@ New to this? Start with [Getting started](Getting-Started).
 - [Install Python](Install-Python), the only thing EPUB, Office, HTML and text files need.
 - [Optional tools](Optional-Tools) for PDF, MOBI and AZW3, and old Word files.
 - [Troubleshooting](Troubleshooting).
+- [Command list](Command-List): every command of `rw.py` 0.76.1 with its options, from the tool's own help.
